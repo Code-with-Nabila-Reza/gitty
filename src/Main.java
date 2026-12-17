@@ -21,18 +21,18 @@ public class Main {
 
     static void init() throws IOException {
         //this might throw an exception
-       new File(".git/objects").mkdirs();
-       /* mkdirs--creates the parent .git folder along w
+       new File(".gitty/objects").mkdirs();
+       /* mkdirs--creates the parent .gitty folder along w
         the objects folder inside it
         */
-       new File(".git/refs").mkdirs();
+       new File(".gitty/refs").mkdirs();
 
-       new File(".git/HEAD").createNewFile(); 
+       new File(".gitty/HEAD").createNewFile(); 
 
-       new FileWriter(".git/HEAD").append("ref: refs/heads/main\n").close(); 
+       new FileWriter(".gitty/HEAD").append("ref: refs/heads/main\n").close(); 
         // HEAD needs to know which branch we're on, even before any commits exist
 
-       System.out.println("Initialized empty gitty repository in .git/"); 
+       System.out.println("Initialized empty gitty repository in .gitty/"); 
 
 
     }
